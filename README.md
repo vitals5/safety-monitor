@@ -1,6 +1,6 @@
 # 🛡️ Safety Monitor for Home Assistant
 
-[![HACS Custom](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://github.com/hacs/default)
+[![Home Assistant Marketplace](https://img.shields.io/badge/Home%20Assistant-Marketplace-41BDF5.svg)](https://www.home-assistant.io/integrations/marketplace/)
 [![GitHub Release](https://img.shields.io/github/v/release/vitals5/safety-monitor?include_prereleases)](https://github.com/vitals5/safety-monitor/releases)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Validate](https://github.com/vitals5/safety-monitor/actions/workflows/validate.yml/badge.svg)](https://github.com/vitals5/safety-monitor/actions/workflows/validate.yml)
@@ -23,9 +23,9 @@ While intrusion alarm systems are built around manual arming states (*Armed Away
 - [Key Features](#-key-features)
 - [Architecture Overview](#-architecture-overview)
 - [Installation](#-installation)
-  - [HACS (Recommended - 1 Click)](#option-1-hacs-1-click-install-recommended)
-  - [Manual HACS Repository](#option-2-manual-hacs-custom-repository)
-  - [Manual Installation](#option-3-manual-zip-installation)
+  - [Home Assistant Marketplace (1-Click Install - Recommended)](#option-1-home-assistant-marketplace-1-click-install)
+  - [Manual Marketplace Custom Repository](#option-2-manual-marketplace-custom-repository)
+  - [Manual ZIP Installation](#option-3-manual-zip-installation)
 - [User Manual & Walkthrough](#-user-manual--walkthrough)
   - [1. Overview & Status Dashboard](#1-overview--status-dashboard)
   - [2. Event History Log with Advanced Filters](#2-event-history-log-with-advanced-filters)
@@ -124,33 +124,33 @@ Safety Monitor runs natively within Home Assistant's async event loop:
 
 ---
 
+<!-- ha-marketplace:exclude-start -->
 ## 🚀 Installation
 
-### Option 1: HACS (1-Click Install - Recommended)
+### Option 1: Home Assistant Marketplace (1-Click Install)
 
-Click the button below to open Safety Monitor directly in your Home Assistant HACS:
+Click the button below to open Safety Monitor directly in the **Home Assistant Marketplace** *(requires Home Assistant 2026.11 or newer)*:
 
-[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=vitals5&repository=safety-monitor&category=integration)
+[![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=vitals5&repository=safety-monitor&category=integration)
 
-1. Click **Download** in HACS.
-2. Restart Home Assistant.
-3. Click the button below to add the integration, or go to **Settings -> Devices & Services -> Add Integration** and search for **Safety Monitor**:
+1. Select **Install** in the Home Assistant Marketplace *(if prompted, connect your GitHub account to allow custom repositories)*.
+2. Once installed, the integration setup opens automatically. If not, restart Home Assistant if prompted under **Settings -> System -> Repairs**, then click the button below or go to **Settings -> Devices & services -> Add integration** and search for **Safety Monitor**:
 
 [![Open your Home Assistant instance and start setting up a new integration.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=safety_monitor)
 
 ---
 
-### Option 2: Manual HACS Custom Repository
+### Option 2: Manual Marketplace Custom Repository
 
-1. Open **HACS** in Home Assistant.
-2. Click the three dots in the top right corner and choose **Custom repositories**.
-3. Paste repository URL:
+1. Open **Settings -> Marketplace** in Home Assistant *(administrator account required)*.
+2. In the upper-right corner, select **Add from link**. *(If you have not connected GitHub yet, follow the prompt to connect your GitHub account).*
+3. Under **GitHub link**, enter the repository URL:
    ```
    https://github.com/vitals5/safety-monitor
    ```
-4. Select Type: **Integration** and click **Add**.
-5. Find **Safety Monitor**, click **Download**, and restart Home Assistant.
-6. Navigate to **Settings -> Devices & Services -> Add Integration** and select **Safety Monitor**.
+   and select **Add**. *(If prompted for **Type**, select **Integration** and select **Add** again).*
+4. Select **Safety Monitor** in the Marketplace list and select **Install**.
+5. Complete the setup dialog, or go to **Settings -> Devices & services -> Add integration** and select **Safety Monitor** *(restart Home Assistant first if prompted under **Settings -> System -> Repairs**)*.
 
 ---
 
@@ -162,9 +162,10 @@ Click the button below to open Safety Monitor directly in your Home Assistant HA
    /config/custom_components/safety_monitor/
    ```
 3. Restart Home Assistant.
-4. Go to **Settings -> Devices & Services -> Add Integration -> Safety Monitor**.
+4. Go to **Settings -> Devices & services -> Add integration -> Safety Monitor**.
 
 ---
+<!-- ha-marketplace:exclude-end -->
 
 ## 📖 User Manual & Walkthrough
 
